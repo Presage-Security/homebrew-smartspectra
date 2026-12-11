@@ -3,9 +3,9 @@
 class SmartspectraRc < Formula
   desc "SmartSpectra C++ SDK release candidate"
   homepage "https://physiology.presagetech.com"
-  url "https://github.com/Presage-Security/homebrew-smartspectra/releases/download/smartspectra-v3.6.0-rc.1/smartspectra-sdk-3.6.0-rc.1-macos-arm64.tar.gz"
-  sha256 "9d3b3e20c7e7f12fe6e8078fecc6e063a10dc16220805395d163e84c176da8f0"
-  version "3.6.0-rc.1"
+  url "https://github.com/Presage-Security/homebrew-smartspectra/releases/download/smartspectra-v3.6.0-rc.2/smartspectra-sdk-3.6.0-rc.2-macos-arm64.tar.gz"
+  sha256 "2c17a3b6a7febfd98edadcbe1248a6a7ff0aad699f4e05727b02e05f9aa0c01b"
+  version "3.6.0-rc.2"
   license "LicenseRef-Proprietary"
   conflicts_with "smartspectra", because: "both install SmartSpectra headers, libraries, and CMake package files"
 
@@ -30,6 +30,9 @@ class SmartspectraRc < Formula
 
         brew uninstall smartspectra-rc
         brew install smartspectra
+        brew link smartspectra
+
+      `brew link` restores a stable install that was unlinked for this one.
     EOS
   end
 
