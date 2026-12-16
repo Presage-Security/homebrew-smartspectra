@@ -3,9 +3,9 @@
 class SmartspectraRc < Formula
   desc "SmartSpectra C++ SDK release candidate"
   homepage "https://physiology.presagetech.com"
-  url "https://github.com/Presage-Security/homebrew-smartspectra/releases/download/smartspectra-v3.6.0-rc.2/smartspectra-sdk-3.6.0-rc.2-macos-arm64.tar.gz"
-  sha256 "2c17a3b6a7febfd98edadcbe1248a6a7ff0aad699f4e05727b02e05f9aa0c01b"
-  version "3.6.0-rc.2"
+  url "https://github.com/Presage-Security/homebrew-smartspectra/releases/download/smartspectra-v3.6.0-rc.3/smartspectra-sdk-3.6.0-rc.3-macos-arm64.tar.gz"
+  sha256 "aa2f9ec1cff9f89b9eae8a78036c205c595fc89996d2a6603089c97e7b430d8b"
+  version "3.6.0-rc.3"
   license "LicenseRef-Proprietary"
   conflicts_with "smartspectra", because: "both install SmartSpectra headers, libraries, and CMake package files"
 
